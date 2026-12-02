@@ -656,7 +656,7 @@ function viewHome() {
     </header>
     <section class="cards">${q ? join + create : create + join}</section>
     <p class="err" id="err">${esc(msg || '')}</p><p class="center muted" id="busy"></p>
-    <p class="center"><button class="link" data-act="rules">How to play</button></p>
+    <p class="center"><button class="link" data-act="rules">How to play</button> · <a class="link" href="https://github.com/ianalloway/beat-the-close" target="_blank" rel="noopener noreferrer">Game source on GitHub</a></p>
     <p class="foot">Teams are named after the rivers around Fairmont, West Virginia, where the Tygart Valley and West Fork meet to form the Mon.</p>
   </main>`;
 }
